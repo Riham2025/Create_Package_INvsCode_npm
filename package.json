@@ -1,0 +1,15 @@
+{
+  "name": "-tara-greet-utils",
+  "version": "1.0.0",
+  "description": "Simple greeting utils",
+  "main": "index.js",
+  "keywords": [
+    "utils",
+    "greet"
+  ],
+  "author": "Tara",
+  "license": "MIT",
+  "peerDependencies": {
+    "bootstrap": "^5.3.8"
+  }
+}
